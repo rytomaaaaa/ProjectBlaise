@@ -1,10 +1,17 @@
 # Blaise — the study assistant that checks its own work
 
-**PUBLIC RELEASE v8.0.0 · Windows**
+**PUBLIC RELEASE v8.1.0 · Windows**
 
 ![Blaise checking work on paper: a photo of a worked equation on the board, with the wrong line boxed in red](images/check-my-work.png)
 
 Blaise is a voice assistant for students that lives on your PC. Say *"Blaise"* and talk, or type.
+
+## New in 8.1.0
+
+- **Printed sheet music, read exactly.** Open a PDF that a music program made - MuseScore, Dorico, LilyPond, Sibelius and others - and Blaise now reads it from the printed notes themselves: the staff lines, the note shapes the music font names, stems, beams, dots, ties, clefs, key and time signatures. Pitches, rhythms and both hands come out the way they were printed, and the piece plays straight away. On five Chopin preludes, 99% of pitches came out right, and 98-99% of notes were fully right (pitch and timing) in four of them.
+- **Only the tricky bars to check.** When a bar is hard to time (several voices, or triplets printed once and then implied), its notes are shown in amber next to your page, so you check just those bars instead of the whole piece. Titles come from the page too ("Prelude (Op. 28, No. 6)").
+- **Scans and photos as before.** A scanned PDF or a photo of a page has no printed notes inside, so Blaise still reads it by picture and asks you to check it before anything plays.
+- **New terms, privacy, refund and cookie policies.** Version 3 of each (30 November 2026) covers Premium and plans, My PC, Sheet music, study duels, the shared board library and phone calls. You'll be asked to read and accept them once after updating.
 
 ## New in 8.0.0
 
