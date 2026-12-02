@@ -1,10 +1,16 @@
 # Blaise — the study assistant that checks its own work
 
-**PUBLIC RELEASE v9.0.0 · Windows**
+**PUBLIC RELEASE v9.0.1 · Windows**
 
 ![Blaise checking work on paper: a photo of a worked equation on the board, with the wrong line boxed in red](images/check-my-work.png)
 
 Blaise is a voice assistant for students that lives on your PC. Say *"Blaise"* and talk, or type.
+
+## New in 9.0.1
+
+- **"Can my PC run it?" works fully again.** The processor and graphics benchmark table it compares your parts against was left out of the downloads since 8.0.0; it's back.
+- **The sheet-music PDF reader has its training.** What it learned from 757 pieces was missing from the 9.0.0 download, so PDFs read a little less well than they should; now it's included.
+- **Blaise 9 for Mac.** Oral exam, Low-energy mode, read aloud and the new Sheet music, on a Mac too (Apple silicon).
 
 ## New in 9.0.0
 
