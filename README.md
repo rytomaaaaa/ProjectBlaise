@@ -1,10 +1,20 @@
 # Blaise — the study assistant that checks its own work
 
-**PUBLIC RELEASE v8.1.0 · Windows**
+**PUBLIC RELEASE v9.0.0 · Windows**
 
 ![Blaise checking work on paper: a photo of a worked equation on the board, with the wrong line boxed in red](images/check-my-work.png)
 
 Blaise is a voice assistant for students that lives on your PC. Say *"Blaise"* and talk, or type.
+
+## New in 9.0.0
+
+- **Oral exam.** Say "give me an oral exam on photosynthesis" - or on a unit of your course, or a file in your study library - and Blaise examines you out loud: three or five questions, no hints while you answer, and one follow-up on whatever you left out. At the end the board shows a grade out of 16 on accuracy, key ideas, reasoning and use of terms, each with a short reason, and every answer marked under its own question. What you missed goes into your Daily 10 and your course map.
+- **Low-energy mode.** On a hard day, say "I'm tired today". The home screen shrinks to one small step (ten minutes on your weakest exam idea, or the next short thing on your list) and a "Not today" button that makes it a rest day - never counted as missed. Nothing is brought up unasked except an exam within three days, the Daily 10 is five questions, and answers are shorter. After two days away, the morning briefing gently offers it. Turn it on for every day in Settings.
+- **Read aloud and easier reading.** A speaker button by the tabs reads whatever is open aloud with the voices already on your PC, lighting each part as it goes. Settings > Easier to read makes text bigger with more space between letters, words and lines.
+- **Sheet music you can trust.** A PDF reading now plays as a labelled draft. "Find an exact copy" looks for the same piece on the Mutopia Project, asks before downloading, checks it's your music, and plays that instead. Or fix it bar by bar - your printed bar is shown above Blaise's reading - and save it as a MusicXML file that opens in MuseScore, Sibelius or Dorico. Bars are numbered the way your edition prints them, and the PDF reader was trained on 757 pieces.
+- **Wait for me, Falling notes and new instruments.** Falling notes drop onto a lit keyboard; "Wait for me" stops at each note until Blaise hears you play it on your piano. Play a piece as piano, guitar, violin, flute, organ or harpsichord (recorded violin, flute, organ and harpsichord from Versilian Studios' free CC0 libraries), and files that name their instruments play with them. The piano now plays with touch and pedal, and trills, mordents and turns are played as written.
+- **Scans read better.** A photographed page is sent to be read without the short-answer wrapper: half the pitches right instead of a third, fewer failures, and about three times faster. Photos are still checked before they play.
+- **New terms and privacy policy (version 4).** They cover oral exams, low-energy mode, read aloud, and Sheet music's exact copies, fixes and saved files. You'll be asked to read and accept them once after updating.
 
 ## New in 8.1.0
 
