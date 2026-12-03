@@ -1,10 +1,18 @@
 # Blaise — the study assistant that checks its own work
 
-**PUBLIC RELEASE v9.0.1 · Windows**
+**PUBLIC RELEASE v9.0.2 · Windows**
 
 ![Blaise checking work on paper: a photo of a worked equation on the board, with the wrong line boxed in red](images/check-my-work.png)
 
 Blaise is a voice assistant for students that lives on your PC. Say *"Blaise"* and talk, or type.
+
+## New in 9.0.2
+
+- **Study from your own files.** PDFs in the study library are read page by page with page numbers, scanned PDFs too, so answers can say which page they come from. Each file has **Study it**, **Oral exam**, **Ask about it** and **Remove** buttons, and "How to use your files" explains them.
+- **Ask for help the way you'd say it.** "Teach me X" opens the right tool for 22 subjects, and "I don't understand X" explains it simply or offers to look it up for you.
+- **A piano course.** "Teach me piano" gives 16 short lessons in 3 units (basics, chords and scales), starting from middle C, with Blaise listening while you play.
+- **Sheet music plays like the page.** Pedal marks, slurs, breaths and pauses, held notes, louder and softer passages and a gradual slow-down are read from your PDF and played.
+- **Privacy and terms version 5.** If a PDF is a scan, its pages are sent as pictures to the vision model to read the words (not in Private mode). You'll be asked to agree to the new version once.
 
 ## New in 9.0.1
 
