@@ -1,10 +1,19 @@
 # Blaise — the study assistant that checks its own work
 
-**PUBLIC RELEASE v9.0.2 · Windows**
+**PUBLIC RELEASE v10.0.0 · Windows**
 
 ![Blaise checking work on paper: a photo of a worked equation on the board, with the wrong line boxed in red](images/check-my-work.png)
 
 Blaise is a voice assistant for students that lives on your PC. Say *"Blaise"* and talk, or type.
+
+## New in 10.0.0
+
+- **Courses by grade and where you live.** Pick grade 9-12, IB or college, and your province, state or UK nation. Blaise teaches your course lesson by lesson on the Teaching Board and ticks each lesson off. There are 164 courses and 3,707 lessons, every one written out step by step, with the maths in each step checked by code.
+- **College as a cheap online school.** 100 college courses in 10 subjects: mathematics (Calc 1-4, Linear Algebra, Real Analysis, Abstract Algebra, Topology, Complex Analysis, Number Theory and more), computer science, AI and machine learning, physics (up to Quantum Mechanics and General Relativity), astronomy and earth science, chemistry (General, Organic, Physical), biology, medicine and health (Anatomy and Physiology, Pathology, Pharmacology, Immunology), psychology and society, and philosophy. Each course says what to take first and what it leads to.
+- **Integration Techniques: Become an Integral Master.** 25 lessons from substitution and integration by parts to Feynman's trick, series and the gamma function, ending in a gauntlet of unusual integrals where the skill is picking the right technique.
+- **Your answers are marked by code.** Every "your turn" answer in a lesson is checked by code, and help grows with each miss: a hint, then the worked example again, then smaller steps on the board. Every try goes into your learner record, so Daily 10 can bring back what you found hard.
+- **Steadier everywhere.** Fixes from a read-through of every file in Blaise.
+- **Terms of use version 6.** A new Courses section: courses are for learning, not a qualification or credit, and the medicine, anatomy, pharmacology and psychology courses teach the science and aren't medical advice. You'll be asked to agree to the new version once.
 
 ## New in 9.0.2
 
