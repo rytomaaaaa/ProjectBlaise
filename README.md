@@ -1,10 +1,15 @@
 # Blaise — the study assistant that checks its own work
 
-**PUBLIC RELEASE v10.0.0 · Windows**
+**PUBLIC RELEASE v10.0.1 · Mac** (Windows: v10.0.0)
 
 ![Blaise checking work on paper: a photo of a worked equation on the board, with the wrong line boxed in red](images/check-my-work.png)
 
 Blaise is a voice assistant for students that lives on your PC. Say *"Blaise"* and talk, or type.
+
+## New in 10.0.1 (Mac)
+
+- **Signing in works on the Mac.** With 9.0.2, many Macs couldn't reach Blaise's server, so signing in and signing up ended in "Internal Server Error". That's fixed.
+- **Blaise 10 for Mac.** Everything new in 10.0.0 is on the Mac too (Apple silicon).
 
 ## New in 10.0.0
 
